@@ -5,6 +5,19 @@ body {
   font-family: Arial, sans-serif;
 }
 
+header {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 24px;
+}
+
+.header-logo {
+  display: block;
+  width: 230px;
+  max-width: 100%;
+  height: auto;
+}
+
 main {
   max-width: 1200px;
   margin: 0 auto;
