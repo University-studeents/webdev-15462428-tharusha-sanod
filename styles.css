@@ -86,6 +86,35 @@ header .desktop-nav {
   background-color: transparent;
   color: #134e4c;
 }
+/* Display three equal cards below the hero. */
+.home-preview {
+  margin-top: 48px;
+}
+
+.preview-grid {
+  display: grid;
+  grid-template-columns: repeat(3, minmax(0, 1fr));
+  gap: 24px;
+}
+
+.preview-card {
+  display: flex;
+  flex-direction: column;
+  padding: 24px;
+  background-color: white;
+  border-radius: 12px;
+}
+
+.preview-card h3 {
+  margin-top: 0;
+}
+
+.preview-card a {
+  margin-top: auto;
+  padding-top: 24px;
+  color: #134e4c;
+  font-weight: bold;
+}
 
 @media (max-width: 700px) {
   .hero {
