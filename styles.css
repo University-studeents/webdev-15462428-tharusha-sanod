@@ -115,6 +115,31 @@ header .desktop-nav {
   color: #134e4c;
   font-weight: bold;
 }
+/* Give the footer a full-width teal background. */
+.site-footer {
+  background-color: #134e4c;
+  color: white;
+}
+
+/* Align the footer content with the header and main content. */
+.footer-content {
+  max-width: 1200px;
+  margin: 0 auto;
+  padding: 20px 24px;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 12px;
+}
+
+.footer-content p {
+  margin: 0;
+}
+
+.footer-content a {
+  color: white;
+}
 
 @media (max-width: 700px) {
   .hero {
