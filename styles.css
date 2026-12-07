@@ -38,6 +38,55 @@ main {
   margin: 0;
 }
 
+/* Align the logo and desktop navigation in one row. */
+header {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 24px;
+}
+
+/* Space out the links and give them the Figma colours. */
+header .desktop-nav {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 24px;
+}
+
+.desktop-nav a {
+  color: #134e4c;
+  text-decoration: none;
+}
+
+.desktop-nav a[aria-current="page"],
+.desktop-nav a:hover,
+.desktop-nav a:focus-visible {
+  text-decoration: underline;
+}
+
+/* Place the two hero buttons side by side. */
+.hero-actions {
+  display: flex;
+  flex-wrap: wrap;
+  gap: 12px;
+  margin-top: 24px;
+}
+
+.hero-button {
+  padding: 12px 20px;
+  border: 1px solid #134e4c;
+  border-radius: 6px;
+  background-color: #134e4c;
+  color: white;
+  font-weight: bold;
+  text-decoration: none;
+}
+
+.hero-button-outline {
+  background-color: transparent;
+  color: #134e4c;
+}
+
 @media (max-width: 700px) {
   .hero {
     grid-template-columns: 1fr;
