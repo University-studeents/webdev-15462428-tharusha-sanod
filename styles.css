@@ -17,6 +17,14 @@ header {
   max-width: 100%;
   height: auto;
 }
+/* Make the logo readable against the green header. */
+header .header-logo {
+  display: block;
+  box-sizing: border-box;
+  background-color: #f7f6f0;
+  padding: 8px 12px;
+  border-radius: 8px;
+}
 
 main {
   max-width: 1200px;
@@ -138,6 +146,27 @@ header .desktop-nav {
 }
 
 .footer-content a {
+  color: white;
+}
+
+
+/* Solid green fill on both hero buttons. */
+.hero-button,
+.hero-button-outline {
+  background-color: #2e7d5a;
+  color: white;
+  border: 1px solid #2e7d5a;
+}
+/* Full-width green desktop header with centred content. */
+body header,
+body .top-bar > header {
+  max-width: none;
+  margin: 0;
+  padding: 20px max(24px, calc((100% - 1200px) / 2));
+  background-color: #134e4c;
+}
+
+body header .desktop-nav a {
   color: white;
 }
 
