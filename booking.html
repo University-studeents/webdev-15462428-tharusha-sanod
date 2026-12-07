@@ -1,0 +1,84 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Booking | Becontree Community Wellbeing Hub</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="top-bar"></div>
+    <header>
+  <a href="booking.html">
+    <img class="header-logo"
+         src="Becontree Community Wellbeing Logo.png"
+         alt="Becontree Community Wellbeing Hub">
+  </a>
+  <nav class="desktop-nav" aria-label="Main navigation">
+    <a href="index.html" >Home</a>
+    <a href="services.html">Services</a>
+    <a href="events.html">Events</a>
+    <a href="booking.html" aria-current="page">Booking</a>
+    <a href="news.html">News</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+  <!-- Navigation that opens when visitors tap Menu on a phone. -->
+<details class="mobile-menu">
+  <summary><span aria-hidden="true">☰</span> Menu</summary>
+
+  <nav aria-label="Main navigation">
+    <a href="index.html" >Home</a>
+    <a href="services.html">Services</a>
+    <a href="events.html">Events</a>
+    <a href="booking.html" aria-current="page">Booking</a>
+    <a href="news.html">News</a>
+    <a href="contact.html">Contact</a>
+  </nav>
+</details>
+<script src="booking.js" defer></script>
+</header>
+  <main class="services-page booking-page">
+  <h1>Book a place</h1>
+  <p><p>Choose a community activity and enter your name and email address to try the booking form.</p>
+
+  <form id="booking-form" class="preview-card booking-form">
+    <label for="activity">Activity</label>
+    <select id="activity" required>
+  <option value="">Choose an activity</option>
+  <option value="wellbeing-walk" data-date="Saturday 9 January 2027">New Year Wellbeing Walk</option>
+  <option value="coffee-morning" data-date="Saturday 23 January 2027">Community Coffee Morning</option>
+  <option value="gentle-yoga" data-date="Saturday 6 February 2027">Gentle Yoga</option>
+  <option value="digital-skills" data-date="Tuesday 9 February 2027">Digital Skills Workshop</option>
+  <option value="family-crafts" data-date="Saturday 13 February 2027">Family Craft Session</option>
+  <option value="budget-cooking" data-date="Saturday 20 February 2027">Cooking on a Budget</option>
+  <option value="community-gardening" data-date="Saturday 6 March 2027">Community Gardening</option>
+  <option value="seated-exercise" data-date="Saturday 20 March 2027">Seated Exercise Session</option>
+</select>
+
+<label for="booking-date">Event date</label>
+<input id="booking-date" type="date"
+       min="2027-01-09" max="2027-03-20" required>
+
+<label for="full-name">Full name</label>
+<input id="full-name" type="text" autocomplete="name" required>
+
+    <label for="email">Email address</label>
+    <input id="email" type="email" autocomplete="email" required>
+
+    <div class="hero-actions">
+      <button class="hero-button" type="submit" disabled>Confirm booking</button>
+      <a href="events.html">Back to events</a>
+    </div>
+
+    <p id="booking-message" role="status"></p>
+  </form>
+</main>
+  <!-- Homepage footer with a link to the Contact page. -->
+<footer class="site-footer">
+  <div class="footer-content">
+    <p>Becontree Community Wellbeing Hub</p>
+    <a href="contact.html">Contact the hub</a>
+  </div>
+</footer>
+</body>
+</html>

@@ -328,3 +328,38 @@ main.events-page {
     grid-template-columns: 1fr;
   }
 }
+main.booking-page {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1248px;
+}
+
+.booking-form {
+  max-width: 620px;
+  gap: 8px;
+}
+
+.booking-form label {
+  margin-top: 8px;
+  font-weight: bold;
+}
+
+.booking-form input,
+.booking-form select {
+  box-sizing: border-box;
+  width: 100%;
+  min-height: 44px;
+  padding: 8px 12px;
+  border: 1px solid #657b75;
+  border-radius: 6px;
+  font: inherit;
+}
+
+.booking-form .hero-actions {
+  align-items: center;
+}
+
+.booking-form .hero-actions a {
+  margin: 0;
+  padding: 0;
+}
