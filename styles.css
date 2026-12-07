@@ -169,6 +169,28 @@ body .top-bar > header {
 body header .desktop-nav a {
   color: white;
 }
+/* Make the hero buttons grow smoothly. */
+.hero-button {
+  transition: transform 0.15s ease;
+}
+
+/* Grow while the button is pressed, including on phones. */
+.hero-button:active {
+  transform: scale(1.05);
+}
+
+/* Grow on hover only on devices that support it. */
+@media (hover: hover) {
+  .hero-button:hover {
+    transform: scale(1.05);
+  }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  .hero-button {
+    transition: none;
+  }
+}
 
 @media (max-width: 700px) {
   .hero {
