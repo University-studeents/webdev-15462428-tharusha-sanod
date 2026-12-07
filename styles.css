@@ -289,3 +289,42 @@ header .mobile-menu {
     align-items: flex-start;
   }
 }
+/* Show two event cards on desktop. */
+.events-page .event-grid {
+  grid-template-columns: repeat(2, minmax(0, 1fr));
+}
+
+.events-page time {
+  margin-bottom: 8px;
+  font-weight: bold;
+}
+
+.events-page .preview-card .hero-button {
+  align-self: flex-start;
+  margin-top: auto;
+  padding: 10px 20px;
+  background-color: #134e4c;
+  color: white;
+  text-decoration: none;
+}
+/* Align the Events content with the header and footer. */
+main.events-page {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1248px; /* 1200px of content plus 24px padding on each side */
+  margin-inline: auto;
+}
+.event-photo {
+  display: block;
+  width: 80% ;
+  aspect-ratio: 15 / 8;
+  object-fit: cover;
+  margin-bottom: 16px;
+  border-radius: 5px;
+}
+
+@media (max-width: 760px) {
+  .events-page .event-grid {
+    grid-template-columns: 1fr;
+  }
+}
