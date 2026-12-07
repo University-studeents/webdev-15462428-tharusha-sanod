@@ -178,6 +178,41 @@ body header .desktop-nav a {
 .hero-button:active {
   transform: scale(1.05);
 }
+/* Match the spacing and card style of the Services design. */
+.services-page {
+  padding-top: clamp(32px, 6vw, 72px);
+}
+
+.services-page h1 {
+  font-size: clamp(32px, 5vw, 56px);
+  margin: 0 0 12px;
+}
+
+.services-intro {
+  font-weight: 600;
+  margin-bottom: 40px;
+}
+
+.services-page .preview-card {
+  border-radius: 0;
+  box-shadow: 0 2px 4px #0003;
+}
+
+.services-page .preview-card h2 {
+  font-size: 28px;
+  margin: 0 0 12px;
+}
+
+body {
+  margin: 0;
+  min-height: 100vh;
+  display: flex;
+  flex-direction: column;
+}
+
+body > .site-footer {
+  margin-top: auto;
+}
 
 /* Grow on hover only on devices that support it. */
 @media (hover: hover) {
