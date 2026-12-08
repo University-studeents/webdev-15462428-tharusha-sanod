@@ -3,6 +3,10 @@ body {
   background-color: #f7f6f0;
   color: #173f3d;
   font-family: Arial, sans-serif;
+  
+}
+.hero h1 {
+  font-size: clamp(32px, 5vw, 56px);
 }
 
 header {
