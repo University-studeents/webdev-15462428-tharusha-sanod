@@ -400,3 +400,25 @@ main.news-page {
     grid-template-columns: 1fr;
   }
 }
+/* Match the Contact page width and cards to the News page. */
+main.contact-page {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1248px;
+  margin-inline: auto;
+}
+
+.contact-page .preview-grid {
+  margin-top: 24px;
+}
+
+.contact-page .preview-card {
+  border-radius: 12px;
+  box-shadow: 0 2px 4px #0002;
+  overflow-wrap: anywhere;
+}
+
+.contact-page address {
+  font-style: normal;
+  line-height: 1.6;
+}
