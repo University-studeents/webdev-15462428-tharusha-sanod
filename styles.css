@@ -422,3 +422,19 @@ main.contact-page {
   font-style: normal;
   line-height: 1.6;
 }
+/* Keep the skip link off-screen until it receives keyboard focus. */
+.skip-link {
+  position: fixed;
+  top: 8px;
+  left: 8px;
+  z-index: 1000;
+  padding: 10px 16px;
+  background: white;
+  color: #134e4c;
+  transform: translateY(-200%);
+}
+
+.skip-link:focus {
+  transform: translateY(0);
+  outline: 2px solid #134e4c;
+}
