@@ -395,11 +395,6 @@ main.news-page {
   outline-offset: 4px;
 }
 
-@media (max-width: 760px) {
-  .news-page .preview-grid {
-    grid-template-columns: 1fr;
-  }
-}
 /* Match the Contact page width and cards to the News page. */
 main.contact-page {
   box-sizing: border-box;
@@ -437,4 +432,15 @@ main.contact-page {
 .skip-link:focus {
   transform: translateY(0);
   outline: 2px solid #134e4c;
+}
+/* Reduce the space below the green header on all pages. */
+body main,
+body main.services-page {
+  margin-top: 0;
+  padding-top: 24px;
+}
+
+/* Remove extra space above the page title. */
+main h1 {
+  margin-top: 0;
 }
