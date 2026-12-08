@@ -111,6 +111,7 @@ header .desktop-nav {
   padding: 24px;
   background-color: white;
   border-radius: 12px;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
 }
 
 .preview-card h3 {
@@ -377,7 +378,7 @@ main.news-page {
 
 .news-page .preview-card {
   border-radius: 12px;
-  box-shadow: 0 2px 4px #0002;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
 }
 
 .news-page .preview-card h2 {
@@ -409,7 +410,7 @@ main.contact-page {
 
 .contact-page .preview-card {
   border-radius: 12px;
-  box-shadow: 0 2px 4px #0002;
+  box-shadow: 0 3px 8px rgba(0, 0, 0, 0.15);
   overflow-wrap: anywhere;
 }
 
