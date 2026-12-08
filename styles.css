@@ -363,3 +363,40 @@ main.booking-page {
   margin: 0;
   padding: 0;
 }
+/* Style the News cards without changing the Services cards. */
+main.news-page {
+  box-sizing: border-box;
+  width: 100%;
+  max-width: 1248px;
+  margin-inline: auto;
+}
+
+.news-page .preview-grid {
+  margin-top: 24px;
+}
+
+.news-page .preview-card {
+  border-radius: 12px;
+  box-shadow: 0 2px 4px #0002;
+}
+
+.news-page .preview-card h2 {
+  font-size: 24px;
+  margin: 0 0 12px;
+}
+
+.news-page .preview-card p {
+  line-height: 1.5;
+  margin: 0 0 12px;
+}
+
+.news-page .preview-card a:focus-visible {
+  outline: 2px solid #134e4c;
+  outline-offset: 4px;
+}
+
+@media (max-width: 760px) {
+  .news-page .preview-grid {
+    grid-template-columns: 1fr;
+  }
+}
